@@ -60,7 +60,7 @@ $time    = date('Y-m-d H:i:s T');
 <body>
     <div class="card">
         <span class="badge">GDG Pune Live Demo version 2.0 </span>
-        <h1>Hello, OpenShift! 🚀</h1>
+        <h1>Hello, deepkanya! 🚀</h1>
         <p class="subtitle">Deployed directly from Git via Source-to-Image (S2I)</p>
         
         <div class="metrics">
